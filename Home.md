@@ -17,6 +17,7 @@ The application is built using a microservices architecture with the following c
 - **WebApp**: Main frontend service that handles user authentication, game selection, and user interface
 - **API Gateway**: Orchestrates communication between the WebApp and game microservices
 - **Game Microservices**: Independent services for each game (Snake, Tetris, Pong)
+- **API Submission Gateway**: Handles game submission data between the submission storage and WebApp
 
 ![Architecture Diagram](/Documentation/CookedDocumentation/CookedGraph.png)
 
