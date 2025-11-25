@@ -48,6 +48,7 @@ The application is built using a microservices architecture with the following c
    ```
 
 2. Start all services using Docker Compose (in dev):
+
 **Linux**
    ```bash
    sudo env=containers docker compose -f docker-compose.dev.yml build --no-cache
@@ -100,36 +101,7 @@ Visual Studio automatically handles:
 
 ## Deployment to AWS
 
-### Setting Up AWS Resources
-
-1. Create an AWS account if you don't have one
-2. Create a new EC2 instance:
-   - Recommended: t2.micro (or larger for production)
-   - Amazon Linux 2 or Ubuntu Server
-   - Configure security group to allow inbound traffic on ports 22 (SSH), 80 (HTTP), and 443 (HTTPS), 8080 (WebApp), 8081 (Gateway), 8082-8084 (Games)
-
-3. Connect to your EC2 instance:
-   
-   **Option 1: AWS Console (Recommended)**
-   - Go to the AWS EC2 Console
-   - Select your EC2 instance
-   - Click "Connect" button at the top of the page
-   - Choose the "EC2 Instance Connect" tab
-   - Click "Connect" to access the browser-based terminal
-
-   **Option 2: SSH Connection**
-   ```bash
-   ssh -i /path/to/your-key.pem ec2-user@your-ec2-public-dns
-   ```
-
-4. Install required software packages by running [EC2-init.sh](/Scripts/ec2_init.sh):
-
-5. Clone the repository and start the services:
-   ```bash
-   git clone https://github.com/Andersonjb1/BucStop-QWERTY.git
-   cd BucStop-QWERTY
-   docker-compose up
-   ```
+For Proper AWS Deployment steps, please see the documentation folder for an in-depth guide.
 
 ### Environment Configuration
 
