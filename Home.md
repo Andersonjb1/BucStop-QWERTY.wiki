@@ -1,6 +1,6 @@
 # BucStop
 
-![BucStop Logo](/Bucstop%20WebApp/BucStop/wwwroot/Logo.png)
+![BucStop Logo](/Documentation/images/Logo.png)
 
 ## Overview
 
