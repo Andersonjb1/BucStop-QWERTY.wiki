@@ -47,9 +47,16 @@ The application is built using a microservices architecture with the following c
    cd BucStop-QWERTY
    ```
 
-2. Start all services using Docker Compose:
+2. Start all services using Docker Compose (in dev):
+**Linux**
    ```bash
-   docker-compose up
+   sudo env=containers docker compose -f docker-compose.dev.yml build --no-cache
+   sudo env=containers docker compose -f docker-compose.dev.yml up -d
+   ```
+**Windows**
+   ```bash
+   $env:ENV="containersLocal"; docker compose -f docker-compose.dev.yml build --no-cache
+   $env:ENV="containersLocal"; docker compose -f docker-compose.dev.yml up -d
    ```
 
 3. Access the application:
@@ -58,6 +65,7 @@ The application is built using a microservices architecture with the following c
    - Snake: http://localhost:8082
    - Pong: http://localhost:8083
    - Tetris: http://localhost:8084
+   - API Submission Gateway: http://localhost:8085
 
 ### Local Development Without Docker
 
@@ -77,6 +85,7 @@ While Docker Compose manages service discovery and networking between containers
      - `Snake`
      - `Pong`
      - `Tetris`
+     - `SubmissionAPIGateway`
    - Configure the startup order with the API Gateway first, followed by the game services, and finally the WebApp
    - Click "OK" to save the configuration
 
